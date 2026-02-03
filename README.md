@@ -1,23 +1,20 @@
-# BIG BANG Number Generator
+# Big Bang Number Generator
 
-This project simulates a BIG BANG prediction model using JavaScript 
+This project generates an array of numbers from 1 to 100 with a special twist:
 
-## Rules
-- Iterate from 1 to 100
-- Divisible by 3 → BIG
-- Divisible by 5 → BANG
-- Divisible by both → BIGBANG
-- Otherwise → number as string
-- Output saved to `output.json`
+- Numbers divisible by 3 are replaced with `"BIG"`.
+- Numbers divisible by 5 are replaced with `"BANG"`.
+- Numbers divisible by both 3 and 5 are replaced with `"BIGBANG"`.
+
+The result is saved to an `output.json` file.
 
 ---
 
-## Requirements
-- Node.js (v16+ recommended)
-- npm
+## Prerequisites
 
----
+Make sure you have [Node.js](https://nodejs.org/) installed on your system. You can check by running:
 
-## Installation
 ```bash
-npm install
+node -v
+npm -v
+
