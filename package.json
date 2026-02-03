@@ -1,0 +1,7 @@
+{
+  "name": "big-bang-generator",
+  "version": "1.0.0",
+  "scripts": {
+    "run:js": "node js/bigBang.js"
+  }
+}
