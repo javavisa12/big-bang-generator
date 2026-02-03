@@ -1,6 +1,6 @@
 # BIG BANG Number Generator
 
-This project simulates a BIG BANG prediction model using JavaScript and TypeScript.
+This project simulates a BIG BANG prediction model using JavaScript 
 
 ## Rules
 - Iterate from 1 to 100
